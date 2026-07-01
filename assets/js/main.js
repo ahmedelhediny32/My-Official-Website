@@ -580,9 +580,9 @@ function openLightbox(src) {
     const modal = document.getElementById('lightbox-modal');
     const img = document.getElementById('lightbox-image');
     const source = document.getElementById('lightbox-image-source');
-    
+
     img.src = src;
-    
+
     modal.classList.remove('hidden');
     modal.classList.add('flex');
 
@@ -645,10 +645,10 @@ document.addEventListener('DOMContentLoaded', function () {
         // Update logo based on theme
         if (isDark) {
             logo.src = 'assets/img/icons/logo%20png%203%20-%20lightt.png';
-            if(document.getElementById('logo-source')) document.getElementById('logo-source').srcset = 'assets/img/icons/logo%20png%203%20-%20lightt.png';
+            if (document.getElementById('logo-source')) document.getElementById('logo-source').srcset = 'assets/img/icons/logo%20png%203%20-%20lightt.png';
         } else {
             logo.src = 'assets/img/icons/logo%20png%202%20-dark.png';
-            if(document.getElementById('logo-source')) document.getElementById('logo-source').srcset = 'assets/img/icons/logo%20png%202%20-dark.png';
+            if (document.getElementById('logo-source')) document.getElementById('logo-source').srcset = 'assets/img/icons/logo%20png%202%20-dark.png';
         }
     };
 
